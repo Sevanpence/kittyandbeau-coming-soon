@@ -7,3 +7,5 @@ The site is a single static `index.html` file: white background, clumsy colourfu
 GitHub Pages publishes `main` at `/(root)`. The primary custom domain is `kittyandbeau.com` (see `CNAME`); DNS is managed separately with Spaceship.
 
 This public teaser is completely separate from the private `family-storybook` development repository.
+
+`/castro/` holds a separate one-page preview of the Castro Cleaners website (kittyandbeau.com/castro/), shared for feedback.
